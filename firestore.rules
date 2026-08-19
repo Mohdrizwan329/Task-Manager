@@ -1,0 +1,15 @@
+rules_version = '2';
+
+// Starter rules for the Task Manager collection.
+//
+// These allow any client to read and write tasks — fine for a local demo or an
+// evaluation build, NOT for production. Once Firebase Authentication is added,
+// scope documents per user (e.g. /users/{uid}/tasks/{taskId}) and require
+// `request.auth.uid == uid`.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /tasks/{taskId} {
+      allow read, write: if true;
+    }
+  }
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Native launch window colour. Matches the Flutter light theme's
+         scaffold background so there is no flash when the engine takes over. -->
+    <color name="launch_background">#F7F7FB</color>
+</resources>

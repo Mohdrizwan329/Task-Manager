@@ -1,0 +1,41 @@
+name: taskmanager
+description: "Task Manager — offline-first Flutter app backed by Cloud Firestore."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Remote data source
+  firebase_core: ^4.1.1
+  cloud_firestore: ^6.0.2
+
+  # Local persistence
+  hive_ce: ^2.11.3
+  hive_ce_flutter: ^2.3.2
+  path_provider: ^2.1.5
+
+  # Connectivity / sync
+  connectivity_plus: ^7.0.0
+
+  # State management
+  provider: ^6.1.5
+
+  # Utilities
+  intl: ^0.20.2
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
